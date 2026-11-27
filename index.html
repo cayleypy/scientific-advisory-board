@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scientific Advisory Board — CayleyPy</title>
+<meta name="description" content="Scientific Advisory Board of CayleyPy, an open-source project for exploring mathematics with AI and Python.">
+<style>
+  :root{
+    --navy:#011B3A;
+    --navy-card:#0a2a52;
+    --navy-line:#1b3f6b;
+    --gold:#d8a94a;
+    --ink:#eef2f7;
+    --muted:#a8b7cb;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--navy);
+    color:var(--ink);
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:56px 24px 72px}
+
+  header{text-align:center;margin-bottom:12px}
+  .kicker{
+    font-size:clamp(34px,5.6vw,56px);line-height:1.05;
+    letter-spacing:.01em;font-weight:700;
+    color:var(--gold);margin:0 0 6px
+  }
+  h1{
+    font-size:clamp(21px,3.1vw,30px);line-height:1.2;margin:0 0 18px;
+    font-weight:550;letter-spacing:.02em;color:var(--ink)
+  }
+  .rule{width:120px;height:3px;background:var(--gold);margin:0 auto 22px;border-radius:2px}
+  .lede{
+    max-width:660px;margin:0 auto 48px;text-align:center;
+    color:var(--muted);font-size:17px
+  }
+
+  .grid{
+    display:flex;flex-wrap:wrap;gap:26px;justify-content:center;
+  }
+  .card{
+    flex:1 1 280px;max-width:320px;
+    background:var(--navy-card);
+    border:1px solid var(--navy-line);
+    border-radius:14px;
+    padding:28px 22px 24px;
+    text-align:center;
+    display:flex;flex-direction:column;
+    transition:transform .18s ease,border-color .18s ease;
+  }
+  .card:hover{transform:translateY(-3px);border-color:var(--gold)}
+  .photo{
+    width:148px;height:148px;border-radius:50%;
+    object-fit:cover;object-position:center top;
+    margin:0 auto 18px;display:block;
+    border:3px solid var(--gold);
+    background:#102e55;
+  }
+  .name{font-size:19px;font-weight:650;margin:0 0 6px}
+  .medal{
+    display:inline-block;margin:0 0 10px;
+    background:var(--gold);color:#07213f;
+    font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+    padding:4px 12px;border-radius:999px;
+  }
+  .card.laureate{border-color:var(--gold);box-shadow:0 0 0 1px rgba(216,169,74,.25)}
+  .role{font-size:14px;color:var(--gold);margin:0 0 12px;line-height:1.45}
+  .bio{font-size:14.5px;color:var(--muted);margin:0 0 18px;flex:1}
+  .links{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+  .links a{
+    font-size:13px;text-decoration:none;color:var(--ink);
+    border:1px solid var(--navy-line);border-radius:999px;
+    padding:5px 13px;transition:background .15s ease,border-color .15s ease;
+  }
+  .links a:hover{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+
+  footer{
+    margin-top:56px;padding-top:22px;border-top:1px solid var(--navy-line);
+    color:#8699b2;font-size:12.5px;text-align:center;line-height:1.7
+  }
+  footer a{color:#8699b2}
+  @media (max-width:520px){
+    .wrap{padding:40px 18px 56px}
+    .photo{width:128px;height:128px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="kicker">CayleyPy</p>
+    <h1>Scientific Advisory Board</h1>
+    <div class="rule"></div>
+  </header>
+
+  <p class="lede">
+    CayleyPy is an open-source project applying machine learning and large-scale
+    computation to problems in group theory, combinatorics and graph theory.
+    Our advisory board brings together mathematicians and physicists working at
+    the frontier of mathematics and artificial intelligence — among them two
+    Fields Medallists and a Fellow of the Royal Society.
+  </p>
+
+  <main class="grid">
+
+    <article class="card">
+      <img class="photo" src="img/douglas.jpg"
+           alt="Portrait of Michael R. Douglas">
+      <h2 class="name">Michael R. Douglas</h2>
+      <p class="role">Senior Research Scientist, CMSA,<br>Harvard University</p>
+      <p class="bio">
+        Theoretical physicist known for D-branes, matrix models and the string
+        theory landscape. His current work develops machine learning as a tool
+        for mathematical research.
+      </p>
+      <p class="links">
+        <a href="https://en.wikipedia.org/wiki/Michael_R._Douglas">Wikipedia</a>
+        <a href="https://cmsa.fas.harvard.edu/ss_people/michael-douglas/">Homepage</a>
+      </p>
+    </article>
+
+    <article class="card">
+      <img class="photo" src="img/ellenberg.jpg"
+           alt="Portrait of Jordan Ellenberg">
+      <h2 class="name">Jordan Ellenberg</h2>
+      <p class="role">John D. MacArthur Professor of Mathematics,<br>University of Wisconsin–Madison</p>
+      <p class="bio">
+        Number theorist and arithmetic geometer, co-author of PatternBoost for
+        AI-assisted mathematical constructions, and author of
+        <em>How Not to Be Wrong</em> and <em>Shape</em>.
+      </p>
+      <p class="links">
+        <a href="https://en.wikipedia.org/wiki/Jordan_Ellenberg">Wikipedia</a>
+        <a href="https://www.math.wisc.edu/staff/ellenberg-jordan/">Homepage</a>
+      </p>
+    </article>
+
+    <article class="card laureate">
+      <img class="photo" src="img/kontsevich.jpg"
+           alt="Portrait of Maxim Kontsevich">
+      <h2 class="name">Maxim Kontsevich</h2>
+      <span class="medal">Fields Medal 1998</span>
+      <p class="role">Permanent Professor,<br>Institut des Hautes &Eacute;tudes Scientifiques</p>
+      <p class="bio">
+        Awarded the Fields Medal in 1998, as well as the Crafoord Prize, the
+        Shaw Prize and two Breakthrough Prizes. His work reshaped deformation
+        quantisation, mirror symmetry and enumerative geometry.
+      </p>
+      <p class="links">
+        <a href="https://en.wikipedia.org/wiki/Maxim_Kontsevich">Wikipedia</a>
+        <a href="https://www.ihes.fr/en/professeur/maxim-kontsevich/">Homepage</a>
+      </p>
+    </article>
+
+    <article class="card laureate">
+      <img class="photo" src="img/smirnov.jpg"
+           alt="Portrait of Stanislav Smirnov">
+      <h2 class="name">Stanislav Smirnov</h2>
+      <span class="medal">Fields Medal 2010</span>
+      <p class="role">Professor of Mathematics,<br>University of Geneva</p>
+      <p class="bio">
+        Awarded the Fields Medal for the proof of conformal invariance of
+        percolation and the planar Ising model in statistical physics. Director
+        of the Swiss national research centre SwissMAP.
+      </p>
+      <p class="links">
+        <a href="https://en.wikipedia.org/wiki/Stanislav_Smirnov">Wikipedia</a>
+        <a href="https://www.unige.ch/math/en/section/enseignants-et-chercheurs-2/stanislav-smirnov">Homepage</a>
+      </p>
+    </article>
+
+    <article class="card">
+      <img class="photo" src="img/soibelman.jpg"
+           alt="Portrait of Yan Soibelman">
+      <h2 class="name">Yan Soibelman</h2>
+      <p class="role">Professor of Mathematics,<br>Kansas State University (M-Center)</p>
+      <p class="bio">
+        Works in quantum groups, symplectic geometry and mathematical physics.
+        With Maxim Kontsevich he developed motivic Donaldson–Thomas theory, the
+        wall-crossing formula and cohomological Hall algebras.
+      </p>
+      <p class="links">
+        <a href="https://en.wikipedia.org/wiki/Yan_Soibelman">Wikipedia</a>
+        <a href="https://www.math.ksu.edu/~soibel/">Homepage</a>
+      </p>
+    </article>
+
+    <article class="card">
+      <img class="photo" src="img/williamson.jpg"
+           alt="Portrait of Geordie Williamson">
+      <h2 class="name">Geordie Williamson</h2>
+      <p class="role">Professor of Mathematics and Director, Sydney Mathematical Research Institute, University of Sydney</p>
+      <p class="bio">
+        Representation theorist and Fellow of the Royal Society. With Google
+        DeepMind he pioneered the use of neural networks to find and prove new
+        conjectures in pure mathematics.
+      </p>
+      <p class="links">
+        <a href="https://en.wikipedia.org/wiki/Geordie_Williamson">Wikipedia</a>
+        <a href="https://www.maths.usyd.edu.au/ut/people?who=G_Williamson&amp;sms=y">Homepage</a>
+      </p>
+    </article>
+
+  </main>
+
+  <footer>
+    <p>
+      Photograph of Stanislav Smirnov courtesy of EPFL; photograph of
+      Maxim Kontsevich supplied by the CayleyPy project.
+      Remaining photographs from Wikimedia Commons:
+      Yan Soibelman — public domain.
+      Michael R. Douglas — Mike Peel, CC BY-SA 4.0.
+      Jordan Ellenberg — CC BY-SA 4.0.
+      Geordie Williamson — Duncan Hull, CC BY-SA 4.0.
+    </p>
+    <p>CayleyPy · open-source mathematics with AI and Python</p>
+  </footer>
+
+</div>
+</body>
+</html>
